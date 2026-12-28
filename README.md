@@ -25,3 +25,5 @@ trailing newline to `/output/entry.txt` when `/output` exists, and to
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Ninety-nine percent is the cruelest number on a progress bar because it is close enough to taste: you have already pictured the finished download, already stopped guarding the connection, already forgiven every slow minute that came before it. A failure at ten percent costs you patience; a failure at ninety-nine costs you the ending you had mentally moved into. That last sliver is where hope does all the damage.
